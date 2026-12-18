@@ -152,7 +152,7 @@ This is a synthetic format example. Sentiment labels are `positive`, `negative`,
 
 ## Experiment Records
 
-The [experiment data file](experiments/表格数据_脚本复核通过.md) includes script-checked per-seed counts from logged runs and matched 20-epoch comparisons in its appendix. It also contains simulated counts used to check the table calculations.
+The appendix in [`experiments/表格数据_脚本复核通过.md`](experiments/表格数据_脚本复核通过.md) contains per-seed counts checked against saved experiment logs and matched 20-epoch comparisons. Tables 2–4 retain the simulated counts documented in the [previous revision](https://github.com/Sterainding/ProSCo/blob/0ddee5a0916cef4f49522cfb1d5ef659aa238581/experiments/%E8%A1%A8%E6%A0%BC%E6%95%B0%E6%8D%AE_%E8%84%9A%E6%9C%AC%E5%A4%8D%E6%A0%B8%E9%80%9A%E8%BF%87.md), and Table 5 retains its illustrative counts.
 
 ## Code
 
