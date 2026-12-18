@@ -11,7 +11,7 @@
 <a href="#quick-start"><img src="assets/badges/pytorch.svg" alt="PyTorch 1.13"></a>
 <a href="#data"><img src="assets/badges/asqp.svg" alt="Task · ASQP"></a>
 
-[Overview](#overview) · [Architecture](#architecture) · [Quick Start](#quick-start) · [Data](#data) · [Code](#code)
+[Overview](#overview) · [Architecture](#architecture) · [Quick Start](#quick-start) · [Data](#data) · [Experiment Records](#experiment-records) · [Code](#code)
 
 </div>
 
@@ -149,6 +149,10 @@ the pizza is good####[('pizza', 'FOOD#QUALITY', 'positive', 'good')]
 This is a synthetic format example. Sentiment labels are `positive`, `negative`, or `neutral`; implicit elements use `NULL`. Category mappings are defined in [`codes/category_mappings.json`](codes/category_mappings.json).
 
 `data/Restaurant/` also retains the supplied `filter_*.txt` variants. They are separate files and are not selected automatically by the main entry point. BIO annotations are under `data/ner/<dataset>/`.
+
+## Experiment Records
+
+The [experiment data file](experiments/表格数据_脚本复核通过.md) includes script-checked per-seed counts from logged runs and matched 20-epoch comparisons in its appendix. It also contains simulated counts used to check the table calculations.
 
 ## Code
 
